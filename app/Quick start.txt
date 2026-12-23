@@ -1,0 +1,64 @@
+FrameCut 1.4.1  •  Windows x64
+
+Use the globe menu in the upper right to switch between English and Russian.
+FrameCut starts in English and remembers the language you choose.
+
+Playback and export use FFmpeg 9.1 Shared. If prompted, click Install to
+download the verified Gyan build once for your Windows account. The download
+is 60 MiB and uses 235 MiB after installation. Existing versions are preserved.
+The standalone FFmpeg and FFprobe programs alone lack the shared libraries.
+Choose Not now to defer setup until you open a video. After setup you can
+edit and export offline.
+
+To choose a drive or folder, click Change… before installation. FrameCut shows
+the full destination and downloads the archive on the selected drive.
+To change it later, click FFmpeg on the start screen, then Change… and Apply.
+FrameCut reuses an existing compatible installation or copies the files
+without downloading them again. The original files remain in place.
+
+Keep the parts you want
+
+Drop a video into the window or click Open video. Drag across the timeline
+to select a clip. Repeat for each part you want to keep. Drag the edges to
+adjust a selection. Click the ruler to move the playhead.
+
+For precise cuts, pause and step through frames with the arrow keys.
+Press I on the first frame to keep and O on the first frame to exclude.
+To keep everything from I to the end, press End and then O.
+If you press O without marking a start, the clip begins at the end of the
+previous clip or at the beginning of the video.
+
+Choose Preview clips to watch the edits in sequence. Select No audio to
+remove the soundtrack from the export. Click Save MP4 and choose a new name.
+Clips follow the original order. Overlapping clips merge automatically.
+The original stays intact. Selections last until you close the video.
+
+Keyboard shortcuts
+
+Space                  Play or pause
+Left / Right           Step back or forward one frame
+Shift + Left / Right   Jump back or forward 5 seconds
+Home / End             Go to the beginning or end of the video
+I / O                  Mark the start or end of a new clip
+Shift + I / O          Set the selected clip’s start or end at the playhead
+Esc                    Clear a mark or leave preview
+Delete                 Remove the selected clip
+Ctrl + Z / Ctrl + Y    Undo or redo
+P                      Preview clips
+F                      Toggle full screen
+M                      Mute or unmute playback
+Ctrl + O / Ctrl + S    Open a video or save the result
+F1                     Show keyboard shortcuts
+
+Use the mouse wheel over the timeline to zoom. Hold Shift while scrolling to pan.
+Click the zoom value to fit the entire video.
+
+Export
+
+FrameCut encodes the selected frames as 8-bit H.264 video in an MP4 file.
+By default it converts the first audio track to stereo AAC if one exists.
+Playback volume has no effect on the exported audio. Extra tracks, subtitles,
+HDR and chapters are omitted. Leave room for temporary files on the output drive.
+
+Keep FrameCut.exe together with the other files in this folder.
+Microsoft .NET Desktop Runtime 10 x64 is required.

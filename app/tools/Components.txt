@@ -1,0 +1,20 @@
+Playback
+
+FrameCut uses libmpv 0.42.0 built from source for Windows x64.
+The mpv, MPlayer and mplayer2 projects. GNU GPL version 2 or later.
+https://github.com/mpv-player/mpv/tree/v0.42.0
+See licenses/mpv for the license and attribution. The supporting libraries
+come from the MSYS2 UCRT64 repository. The licenses directory includes
+their notices and packages.lock.json with the package names and digests.
+https://repo.msys2.org/mingw/ucrt64/
+https://github.com/msys2/MINGW-packages
+
+Playback, video analysis, thumbnails and export
+
+The installer offers FFmpeg 9.1 Full Shared by Gyan, GNU GPL version 3.
+FFmpeg, FFprobe and seven shared DLLs are installed separately.
+https://github.com/GyanD/codexffmpeg/releases/tag/9.1
+https://github.com/FFmpeg/FFmpeg/commit/74e4393595
+See README.txt and LICENSE for build details and license text.
+SHA-256 of ffmpeg-9.1-full_build-shared.7z
+6BC6F09CD4379ED914489728044C1E0115861A9D47F7A1C07D71B8BEC02708D7

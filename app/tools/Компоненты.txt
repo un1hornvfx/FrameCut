@@ -1,0 +1,21 @@
+Воспроизведение
+
+FrameCut использует libmpv 0.42.0, собранную из исходников для Windows x64.
+Проекты mpv, MPlayer и mplayer2. GNU GPL версии 2 или более поздней.
+https://github.com/mpv-player/mpv/tree/v0.42.0
+Сведения об авторах и лицензия находятся в папке licenses/mpv.
+Вспомогательные библиотеки взяты из репозитория MSYS2 UCRT64.
+В папке licenses находятся лицензии и список пакетов с контрольными
+суммами в файле packages.lock.json.
+https://repo.msys2.org/mingw/ucrt64/
+https://github.com/msys2/MINGW-packages
+
+Воспроизведение, анализ видео, миниатюры и экспорт
+
+FrameCut предлагает установить FFmpeg 9.1 Full Shared от Gyan под GNU GPL
+версии 3. FFmpeg, FFprobe и семь общих DLL устанавливаются отдельно.
+https://github.com/GyanD/codexffmpeg/releases/tag/9.1
+https://github.com/FFmpeg/FFmpeg/commit/74e4393595
+Сведения о сборке и лицензия находятся в README.txt и LICENSE.
+SHA-256 архива ffmpeg-9.1-full_build-shared.7z
+6BC6F09CD4379ED914489728044C1E0115861A9D47F7A1C07D71B8BEC02708D7

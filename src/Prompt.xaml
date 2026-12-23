@@ -1,0 +1,19 @@
+<Window x:Class="FrameCut.Prompt" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" SizeToContent="Height" Width="490"
+ WindowStartupLocation="CenterOwner" ShowInTaskbar="False" ResizeMode="NoResize" WindowStyle="None"
+ Background="#191D24" Foreground="#F2F5F8" FontFamily="Segoe UI" FontSize="14" UseLayoutRounding="True"
+ TextOptions.TextFormattingMode="Display">
+ <Border BorderBrush="#454F60" BorderThickness="1" Padding="24">
+  <Grid>
+   <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <TextBlock FontSize="19" FontWeight="SemiBold" Text="{Binding Title,RelativeSource={RelativeSource AncestorType=Window}}"/>
+   <ScrollViewer Grid.Row="1" Margin="0,15,0,20" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+    <TextBlock x:Name="Body" TextWrapping="Wrap" LineHeight="20" Foreground="#D8DFE9"/>
+   </ScrollViewer>
+   <StackPanel Grid.Row="2" HorizontalAlignment="Right" Orientation="Horizontal">
+    <Button x:Name="Negative" IsCancel="True" Focusable="True" MinWidth="91" Margin="0,0,10,0" Content="{DynamicResource Loc.No}"/>
+    <Button x:Name="Positive" Click="Accept" MinWidth="91" Focusable="True" Style="{DynamicResource Primary}"/>
+   </StackPanel>
+  </Grid>
+ </Border>
+</Window>

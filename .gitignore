@@ -1,0 +1,33 @@
+# Local build outputs, toolchains and IDE state
+/.build/
+**/bin/
+**/obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.pdb
+__pycache__/
+*.py[cod]
+*.log
+Thumbs.db
+.DS_Store
+.env
+.env.*
+*.pfx
+*.p12
+
+# The player and the native libraries ship as a release archive.
+/*.zip
+/app/*
+!/app/*.txt
+!/app/tools/
+/app/tools/*
+!/app/tools/Components.txt
+!/app/tools/Компоненты.txt
+
+# Local sample videos and per-run export folders
+/tests/*.mp4
+/tests/*.mkv
+/tests/????????/
